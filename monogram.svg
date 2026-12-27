@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600">
+<defs>
+ <linearGradient id="face" x1="0" x2=".95" y1="0" y2=".47">
+ <stop stop-color="#310914"/><stop offset=".18" stop-color="#80142d"/><stop offset=".34" stop-color="#ba334f"/><stop offset=".46" stop-color="#922039"/><stop offset=".72" stop-color="#5a0b20"/><stop offset="1" stop-color="#310612"/>
+ </linearGradient>
+ <linearGradient id="edge" x2=".85" y2=".35">
+ <stop stop-color="#5d1021"/><stop offset=".2" stop-color="#ffb5ad"/><stop offset=".4" stop-color="#ce4459"/><stop offset=".7" stop-color="#791127"/><stop offset="1" stop-color="#f99899"/>
+ </linearGradient>
+ <linearGradient id="side" x2=".22" y2="1">
+ <stop stop-color="#1b060d"/><stop offset=".35" stop-color="#571120"/><stop offset=".62" stop-color="#30060e"/><stop offset="1" stop-color="#110509"/>
+ </linearGradient>
+ <linearGradient id="polish" x2="1" y2=".5">
+ <stop stop-color="#360713"/><stop offset=".35" stop-color="#ad304d"/><stop offset=".6" stop-color="#4f0918"/><stop offset="1" stop-color="#17030a"/>
+ </linearGradient>
+ <path id="s" d="M360,0 90,0 0,90 0,146 62,208 264,208 278,222 278,246 246,278 66,278 0,360 270,360 360,270 360,214 298,152 96,152 82,138 82,114 114,82 294,82Z"/></defs><g transform="translate(300 300) rotate(-12) skewX(-9) translate(-201 -197)"><use href="#s" transform="translate(42 34)" fill="#300715" stroke="#883349" stroke-width="2"/>
+<path fill="url(#side)" stroke="#712038" d="M62,208L264,208l42,34L104,242Z"/>
+<path fill="url(#side)" stroke="#712038" d="M0,360L270,360l42,34L42,394Z"/>
+<path fill="url(#side)" stroke="#712038" d="M270,360L360,270l42,34L312,394Z"/>
+<path fill="url(#polish)" stroke="#712038" d="M360,270L360,214l42,34L402,304Z"/>
+<path fill="url(#polish)" stroke="#712038" d="M360,214L298,152l42,34L402,248Z"/>
+<path fill="url(#polish)" stroke="#712038" d="M96,152L82,138l42,34L138,186Z"/>
+<path fill="url(#polish)" stroke="#712038" d="M82,138L82,114l42,34L124,172Z"/>
+<path fill="url(#side)" stroke="#712038" d="M82,114L114,82l42,34L124,148Z"/>
+<path fill="url(#side)" stroke="#712038" d="M114,82L294,82l42,34L156,116Z"/>
+<path fill="url(#side)" stroke="#712038" d="M294,82L360,0l42,34L336,116Z"/>
+<use href="#s" fill="url(#face)" stroke="url(#edge)" stroke-linejoin="round" stroke-width="4"/></g></svg>
