@@ -11,6 +11,38 @@
     <link rel="icon" href="./mark.svg" />
     <script type="module" crossorigin src="./assets/index-DyaaETb9.js"></script>
     <link rel="stylesheet" crossorigin href="./assets/index-C-rwQO5h.css">
+    <script>
+      // Keep demo routes (#/...) intact. React handles legacy section links.
+      const sections = new Set(["#home", "#about", "#services", "#projects", "#contact"]);
+      function cleanSection() {
+        if (sections.has(location.hash)) {
+          history.replaceState(history.state, "", location.pathname + location.search);
+        }
+      }
+      if (sections.has(location.hash)) {
+        const observer = new MutationObserver(() => {
+          if (!sections.has(location.hash)) return observer.disconnect();
+          const target = document.getElementById(location.hash.slice(1));
+          if (!target) return;
+          observer.disconnect();
+          target.scrollIntoView({ behavior: "instant" });
+          cleanSection();
+        });
+        observer.observe(document.documentElement, { childList: true, subtree: true });
+      }
+      window.addEventListener("hashchange", () => setTimeout(cleanSection, 0));
+      document.addEventListener("click", event => {
+        if (event.defaultPrevented || event.button || event.ctrlKey || event.metaKey ||
+            event.shiftKey || event.altKey || !document.getElementById("home")) return;
+        const hash = event.target.closest("a")?.getAttribute("href");
+        if (!sections.has(hash)) return;
+        const section = document.getElementById(hash.slice(1));
+        if (!section) return;
+        event.preventDefault();
+        section.scrollIntoView();
+        cleanSection();
+      });
+    </script>
   </head>
   <body style="margin: 0; background: #09090b">
     <div id="root"></div>
